@@ -7,6 +7,7 @@ plugins {
     id 'gradlebuild.media3-settings-logic'
 }
 
+rootProject.name = 'FantaGram-Android'
 include ':TMessagesProj'
 include ':TMessagesProj_App'
 include ':TMessagesProj_AppHuawei'
